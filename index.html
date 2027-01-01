@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>RecoHealth</title>
+<meta name="theme-color" content="#f3ecdf">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:'Dancing Script',cursive;font-weight:700;color:#22382a;background:#f3ecdf;min-height:100dvh}
+#app{max-width:480px;margin:0 auto;padding:calc(14px + env(safe-area-inset-top)) 12px 40px}
+body.rail #app{padding-left:80px}
+h1{font-size:24px;text-align:center;margin:4px 0 14px}h2{font-size:18px;margin:0 0 8px;font-weight:500}
+.card{background:#faf6ec;border:1px solid #fffdf6;border-radius:22px;box-shadow:0 8px 22px rgba(90,70,40,.12);padding:16px;margin-bottom:14px}
+button,input,textarea,.file{font-family:inherit;font-weight:700;font-size:16px;color:#22382a}
+button,.file{cursor:pointer;min-height:46px;border-radius:23px;border:1px solid #d9d2bf;background:#fdfaf2;padding:0 14px}
+.main,.file{background:#3c5a43;color:#fff;border:0;font-weight:700}
+.file{display:flex;align-items:center;justify-content:center;margin:8px 0}
+.file input{position:absolute;opacity:0;width:1px;height:1px}
+input,textarea{width:100%;border:1px solid #ddd5c0;border-radius:14px;background:#fffdf7;padding:12px;margin:4px 0 10px}
+label{font-size:17px}.wide{width:100%}
+.row{display:flex;gap:8px;align-items:center}.row>*{flex:1;min-width:0}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:2px;text-align:center}
+.cal button{min-height:38px;padding:0;border-radius:50%;border:3px solid transparent;background:transparent;font-size:13px}
+.cal button.g{background:#c8d8bd}.cal button.b{background:#c7715c;color:#fff}.cal button.sel{border-color:#22382a}
+.on-g{background:#3c5a43;color:#fff}.on-b{background:#a9523f;color:#fff}
+.hero{position:relative;margin:calc(-14px - env(safe-area-inset-top)) -12px 16px -12px;height:340px;background:url(hero.jpg) 72% bottom/cover;border-radius:0 0 30px 70px;overflow:hidden;padding:calc(16px + env(safe-area-inset-top)) 16px}
+.hero::before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(250,244,230,.9),rgba(250,244,230,.45) 55%,transparent 80%)}
+.hero>*{position:relative}
+.hero .t{font-size:30px;line-height:1.12;font-weight:700;margin:6px 0 8px}
+.hero p{font-size:16px;margin:0 0 14px;max-width:190px;line-height:1.5}
+.gear{position:absolute!important;right:12px;top:calc(12px + env(safe-area-inset-top));width:44px;padding:0}
+.focus{height:128px;border-radius:18px;border:0;padding:10px 8px;text-align:left;display:flex;flex-direction:column;justify-content:flex-start;font-size:15px;line-height:1.15;background-size:cover;background-position:center bottom;box-shadow:0 8px 18px rgba(90,70,40,.18)}
+.ring{flex:none!important;width:96px;height:96px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.ring span{width:72px;height:72px;border-radius:50%;background:#faf6ec;display:flex;align-items:center;justify-content:center;font-size:22px}
+.quote{background:url(quote.jpg) center/cover;font-size:18px;line-height:1.4;padding:20px 18px;min-height:118px}
+.graph{border-radius:22px;background:#faf6ec;box-shadow:0 8px 22px rgba(90,70,40,.12);padding:16px;margin-bottom:14px}
+.graph svg{width:100%;display:block;margin-top:8px}
+img.full{width:100%;border-radius:22px;display:block;margin-bottom:14px}
+img.banner{height:190px;object-fit:cover}
+.muted{font-size:16px;opacity:.75}
+nav{position:fixed;left:max(6px,calc(50% - 234px));top:calc(12px + env(safe-area-inset-top));bottom:12px;width:66px;background:rgba(250,246,236,.96);border-radius:24px;box-shadow:0 8px 22px rgba(90,70,40,.16);padding:10px 5px;display:flex;flex-direction:column;align-items:stretch;gap:8px;overflow-y:auto}
+nav img{width:44px;height:44px;align-self:center;margin-bottom:10px;flex:none}
+nav button{flex:none;height:64px;border:0;border-radius:18px;background:transparent;font-size:14px;padding:0}
+nav button.on{background:#6b8466;color:#fff}
+.made{text-align:center;font-size:15px;margin-top:18px;opacity:.7}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main id="app"></main>
+<nav id="nav" hidden></nav>
+<script src="app.js"></script>
+</body>
+</html>
